@@ -1,9 +1,6 @@
 let currentSlide = 0;
 
 let images =[
-"makeup1.jpg"
-"makeup2.jpg"
-
 
 ];
 
