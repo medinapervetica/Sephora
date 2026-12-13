@@ -1,9 +1,9 @@
 let currentSlide = 0;
 
 let images =[
-  "images/makeup8.jpg.jpeg",
-  "images/makeup9.jpg.jpeg",
-  "images/makeup10.jpg.jpeg"
+  "makeup8.jpg.jpeg",
+  "makeup9.jpg.jpeg",
+  "makeup10.jpg.jpeg"
 
 ];
 
