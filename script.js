@@ -1,3 +1,4 @@
+console.log=("SCRIPT LOADED");
 let currentSlide = 0;
 
 let images =[
@@ -73,21 +74,17 @@ if (registerForm) {
       alert("Password do not match!");
     }else {
       alert("Your account has been created successfully!");
-
-      registerForm.requestFullscreen();
+      window.location.href="index.html";
     }
   });
 }
 
-let loinForm = document.getElementById("loginForm");
+let loginForm = document.getElementById("loginForm");
 
 if (loginForm){
-  loginForm.addEventListene("Sublit" , function(event){
+  loginForm.addEventListener("submit" , function(event){
     event.preventDefault();
-
-    alert("Login form submitted succsessfully");
-
-    loginForm.reset();
+    window.location.href="index.html";
   });
 }
 
